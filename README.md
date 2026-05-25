@@ -43,6 +43,7 @@ Any comments, suggestions? [Let us know!](https://github.com/quilloughbee/awesom
 ### Tools
 
 - [Alby](https://github.com/getAlby/lightning-browser-extension) - A browser extension to bring the Bitcoin Lightning Network to the browser
+- [LightningFaucet](https://lightningfaucet.com/) - A Bitcoin and Lightning faucet for earning sats and withdrawing over Lightning
 - [lnproxy](https://github.com/lnproxy/lnproxy) - lnproxy takes a bolt 11 invoice and generates a “wrapped” invoice that can be settled if and only if the original invoice is settled
 - [Tallycoin Connect](https://github.com/djbooth007/tallycoin_connect) - Install Tallycoin Connect on a bitcoin node to allow for the retrieval of lightning invoices via Tallycoin. LND required.
 - [TARO](https://github.com/lightninglabs/taro) - Taro Daemon tarod implements the Taro protocol for issuing assets on the Bitcoin blockchain
